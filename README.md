@@ -61,3 +61,9 @@ docker-compose.yml
 - 检索结果带元数据（案号、法院、判决日期、法条）随上下文进入 prompt，回答要求注明出处
 - 会话按用户隔离：`ChatSession` 带 `user_id`，接口层校验归属，越权返回 404
 - BM25 词表从向量库已有文档构建，避免二次维护同一份语料
+
+<!-- 界面截图：把截图放到 docs/screenshots/ 后，取消下面注释并改文件名
+## 界面截图
+
+![界面截图](docs/screenshots/home.png)
+-->
